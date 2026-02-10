@@ -1,3 +1,3 @@
 <img src="../images/Chip-Ganassi-Racing-Logo.png">
 
-## Just Win.
+## One Team. One Goal.
